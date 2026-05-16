@@ -1,0 +1,111 @@
+# === 1. 主要在欧美市场运营的中国AI产品/团队 ===
+## lovart.ai（全球/欧美为主）
+DOMAIN-SUFFIX,lovart.ai
+DOMAIN,web-static3.lovart.ai
+DOMAIN,www.lovart.ai
+DOMAIN,api.lovart.ai
+DOMAIN,creator.lovart.ai
+DOMAIN,cdn.lovart.ai
+DOMAIN,um.lovart.ai
+DOMAIN,static.lovart.ai
+DOMAIN,sso.lovart.ai
+DOMAIN,image.lovart.ai
+DOMAIN,log.lovart.ai
+DOMAIN,pay.lovart.ai
+DOMAIN,pic.lovart.ai
+DOMAIN,pic-global.lovart.ai
+DOMAIN,prod-creator-api.lovart.ai
+DOMAIN,prod-um-api.lovart.ai
+DOMAIN,test-creator-api.lovart.ai
+DOMAIN,test-um-api.lovart.ai
+## HeyGen（深圳团队，AI视频生成，全球/欧美营收快速增长）
+DOMAIN-SUFFIX,heygen.com
+DOMAIN,app.heygen.com
+DOMAIN,api.heygen.com
+DOMAIN,static.heygen.com
+DOMAIN,www.heygen.com
+## PixVerse（北京团队，AI视频生成，全球/欧美用户百万+）
+DOMAIN-SUFFIX,pixverse.ai
+DOMAIN,app.pixverse.ai
+DOMAIN,cdn.pixverse.ai
+DOMAIN,auth.pixverse.ai
+DOMAIN,www.pixverse.ai
+DOMAIN,api.pixverse.ai
+## Leonardo AI（新加坡团队，欧美创作者活跃）
+DOMAIN-SUFFIX,leonardo.ai
+DOMAIN,app.leonardo.ai
+DOMAIN,api.leonardo.ai
+
+
+#TRAE 国际版 / 全球
+DOMAIN-SUFFIX,trae.ai
+DOMAIN,trae.ai
+DOMAIN,www.trae.ai
+DOMAIN,api.trae.ai
+DOMAIN,docs.trae.ai
+DOMAIN,cdn.trae.ai
+DOMAIN,static.trae.ai
+DOMAIN,assets.trae.ai
+DOMAIN,auth.trae.ai
+DOMAIN,portal.trae.ai
+DOMAIN,chat.trae.ai
+DOMAIN,builder.trae.ai
+DOMAIN,agent.trae.ai
+DOMAIN,telemetry.trae.ai
+DOMAIN,logs.trae.ai
+DOMAIN,updates.trae.ai
+DOMAIN,download.trae.ai
+DOMAIN,install.trae.ai
+DOMAIN,mirror.trae.ai
+DOMAIN,region.trae.ai
+
+#TraeIDE / 衍生域
+DOMAIN-SUFFIX,traeide.com
+DOMAIN,traeide.com
+DOMAIN,www.traeide.com
+DOMAIN,api.traeide.com
+DOMAIN,docs.traeide.com
+DOMAIN,cdn.traeide.com
+DOMAIN,static.traeide.com
+DOMAIN,assets.traeide.com
+DOMAIN,auth.traeide.com
+DOMAIN,portal.traeide.com
+DOMAIN,chat.traeide.com
+DOMAIN,download.traeide.com
+
+#cohere
+DOMAIN-SUFFIX,cohere.com
+DOMAIN,dashboard.cohere.com
+DOMAIN,api.cohere.com
+DOMAIN,welcome.cohere.com
+DOMAIN,docs.cohere.com
+
+## Flowith（AI应用平台，多端服务，全球用户增长）
+DOMAIN-SUFFIX,flowith.io
+DOMAIN,try.flowith.io
+DOMAIN,www.flowith.io
+DOMAIN,doc.flowith.io
+DOMAIN,api.flowith.io
+DOMAIN,os.flowith.io
+DOMAIN,app.flowith.io
+DOMAIN,blog.flowith.io
+DOMAIN,cdn.flowith.io
+DOMAIN,auth.flowith.io
+DOMAIN,ios.flowith.io
+DOMAIN,web.flowith.io
+DOMAIN,zh.annas-archive.org
+DOMAIN-SUFFIX,annas-archive.org
+
+# Supabase
+DOMAIN-SUFFIX,supabase.com
+DOMAIN,supabase.com
+DOMAIN,www.supabase.com
+DOMAIN,app.supabase.com
+DOMAIN,api.supabase.com
+DOMAIN,docs.supabase.com
+DOMAIN,status.supabase.com
+DOMAIN,supabase.com
+DOMAIN-SUFFIX,supabase.co
+# Supabase Storage / Project
+DOMAIN-SUFFIX,supabase.co
+DOMAIN-SUFFIX,supabase.in
